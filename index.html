@@ -1,29 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Andre's Game Portal</title>
-  <style>
-    body{background:#111;color:#eee;font-family:Arial;text-align:center;margin:0;padding:20px}
-    h1{color:#0ff;margin:10px}
-    .grid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-    .card{width:320px;padding:10px;background:#222;border-radius:8px;border:1px solid #0ff}
-    iframe{width:100%;height:240px;border:0;border-radius:6px}
-    a{color:#0ff}
-  </style>
-</head>
-<body>
-  <h1>Andre's Game Portal</h1>
-  <p>Click a game to play — all in the browser.</p>
-  <div class="grid">
-    <div class="card"><h3>Snake</h3>
-      <iframe src="https://playsnake.org/"></iframe></div>
-    <div class="card"><h3>2048</h3>
-      <iframe src="https://play2048.co/"></iframe></div>
-    <div class="card"><h3>Slither.io</h3>
-      <iframe src="https://slither.io/"></iframe></div>
-  </div>
-  <p style="font-size:12px;color:#bbb">Want more games? Replace or add iframe src URLs in this file.</p>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Andre's Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09121b;color:#eef6fb;font:15px system-ui,Arial;min-height:100vh}.wrap{max-width:1120px;margin:auto;padding:34px 22px}.hero{padding:34px;border:1px solid #294454;border-radius:20px;background:radial-gradient(circle at 85% 10%,#1b514b 0,transparent 35%),linear-gradient(130deg,#142735,#0d1a25);margin-bottom:24px}.eyebrow{color:#65dba8;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(35px,6vw,60px);line-height:1;margin:12px 0}.hero p{color:#a8bfca;max-width:650px;line-height:1.6}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}.card{background:#132330;border:1px solid #2c4556;border-radius:15px;padding:18px;display:flex;flex-direction:column;min-height:210px}.icon{font-size:35px;margin-bottom:10px}.tag{font-size:10px;color:#76dcb2;letter-spacing:1.3px;text-transform:uppercase;font-weight:800}.card h2{margin:8px 0;font-size:21px}.card p{color:#9eb2bf;line-height:1.5;font-size:13px;flex:1}.play{display:inline-block;text-decoration:none;text-align:center;background:#23694f;border:1px solid #3b9976;color:#f1fff8;border-radius:9px;padding:11px;font-weight:800}.play:hover{filter:brightness(1.18)}.secondary{background:#20384a;border-color:#3d6074}.footer{color:#778e9c;font-size:11px;margin-top:25px;text-align:center}@media(max-width:550px){.wrap{padding:16px}.hero{padding:24px}.card{min-height:190px}}
+</style></head><body><main class="wrap"><section class="hero"><div class="eyebrow">Andre's personal arcade</div><h1>Pick a game.<br>Make a new high score.</h1><p>A growing collection of browser games. No downloads, no complicated setup. Open a game and play.</p></section>
+<div class="grid">
+<article class="card"><div class="icon">🐍</div><div class="tag">Arcade survival</div><h2>Snake Arena</h2><p>Steer through a glowing arena, eat orbs, outgrow rival bots, and use boost carefully. Best runs save on this device.</p><a class="play" href="slither-arena.html">Play Snake Arena →</a></article>
+<article class="card"><div class="icon">🟪</div><div class="tag">Platformer · 3 stages</div><h2>Pixel Speedrun</h2><p>Jump gaps, avoid hazards, hit checkpoints, and race the clock. Each level tracks your personal best time.</p><a class="play" href="pixel-speedrun.html">Play Pixel Speedrun →</a></article>
+<article class="card"><div class="icon">🍪</div><div class="tag">Incremental strategy</div><h2>Cookie Empire</h2><p>Start with one cookie click. Buy cursors, grandmas, farms, factories, upgrades, and build a ridiculous cookie operation.</p><a class="play" href="cookie-empire.html">Play Cookie Empire →</a></article>
+<article class="card"><div class="icon">🏙️</div><div class="tag">Business simulation</div><h2>Metro Mogul</h2><p>Rent properties, open businesses, hire workers, manage daily cash flow, and grow your company across the city.</p><a class="play" href="metro-mogul.html">Play Metro Mogul →</a></article>
+<article class="card"><div class="icon">🔢</div><div class="tag">Classic puzzle</div><h2>2048</h2><p>Combine matching tiles and try to reach 2048.</p><a class="play secondary" href="https://play2048.co/" target="_blank" rel="noopener">Play 2048 ↗</a></article>
+</div><div class="footer">ANDRE'S ARCADE · Built for the browser · Progress is saved locally for supported games</div></main></body></html>
